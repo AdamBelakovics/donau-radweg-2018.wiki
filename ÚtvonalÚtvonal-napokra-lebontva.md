@@ -1,5 +1,3 @@
-# Útvonal napokra lebontva
-
 ## 1. nap
 
 ## 2. nap
